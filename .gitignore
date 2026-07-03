@@ -16,8 +16,4 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Generated outputs
-python/charts/
-sql/query_results/
-excel/Stock_Market_Analysis.xlsx
-sql/stock_analysis.db
+
